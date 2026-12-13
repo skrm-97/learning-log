@@ -1,0 +1,33 @@
+ls -la
+cat ./'-files'
+cat ./..files
+ls /etc > etc-files.txt
+wc -l etc-files.txt
+ls /etc | wc -l
+echo "one line" > notes.txt
+echo "second line" >> notes.txt
+cat /etc/services | head -20
+cat /etc/services | tail -5
+grep postgress /etc/services
+grep -i HTTP /etc/services | head
+grep -c tcp /etc/services
+find ~/shared -name "*.txt"
+find /etc -name "*.conf" 2>/dev/null | head
+sort etc-files.txt | head
+sort etc-files.txt | sort -r | head -5
+touch secret.txt
+ls -l secret.txt
+chmod 600 secret.txt
+ls -l secret.txt
+echo 'echo "hello first script"' > hello.sh
+./hello.sh
+chmod +x hello.sh
+./hello.sh
+
+whoami
+id
+sudo adduser testuser
+give password
+su - testuser
+sudo deluser --remove-home testuser
+
