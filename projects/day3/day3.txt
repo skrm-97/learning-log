@@ -1,0 +1,32 @@
+ps aux | head
+ps aux | wc -l
+top
+sudo apt install htop -y
+htop
+sleep 300 &
+jobs
+ps aux | grep sleep
+kill %1
+jobs
+sudo apt install nginx -y
+systemctl status nginx
+sudo systemctl stop nginx
+systemctl status nginx
+sudo systemctl start nginx
+sudo systemctl restart nginx
+systemctl is-enabled nginx
+journalctl -u nginx --no-pager | tail -20
+ip addr
+ping -c 4 google.com
+curl http://localhost
+curl -I https://github.com
+sudo ss -tlnp
+dig github.com
+echo $HOME
+echo $PATH
+which ls
+which nginx
+export GREETING="Namaste"
+echo $GREETING
+sudo systemctl stop nginx
+sudo systemctl disable nginx
